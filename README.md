@@ -2,7 +2,7 @@
 
 Tetris klasik yang dibuat dengan Python menggunakan library `pygame`. Proyek ini mencakup semua fitur dasar game Tetris, termasuk sistem skor, rotasi blok (termasuk blok panjang 4), deteksi tabrakan, dan sistem level.
 
-![Tetris Preview](preview.png) <!-- opsional jika kamu punya screenshot -->
+![Tetris Preview](Preview.png) <!-- opsional jika kamu punya screenshot -->
 
 ---
 
