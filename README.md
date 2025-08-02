@@ -1,85 +1,79 @@
 # 🎮 Tetris Game in Python (Pygame)
 
-Tetris klasik yang dibuat dengan Python menggunakan library `pygame`. Proyek ini mencakup semua fitur dasar game Tetris, termasuk sistem skor, rotasi blok (termasuk blok panjang 4), deteksi tabrakan, dan sistem level.
+Classic Tetris built in Python using the `pygame` library. This project includes all the basic features of a Tetris game, including a scoring system, block rotation (including blocks of length 4), collision detection, and a level system.
 
-![Tetris Preview](Preview.png) <!-- opsional jika kamu punya screenshot -->
-
----
-
-## 🧩 Fitur Utama
-
-- ✅ Semua 7 bentuk blok Tetris (I, J, L, O, S, T, Z)
-- 🔄 Rotasi blok dengan tombol panah atas
-- ⬇️ Pergerakan blok ke bawah otomatis
-- 💥 Penghapusan baris penuh
-- 🧠 Deteksi tabrakan dan game over
-- 🧱 Sistem grid berbasis warna
-- 🎮 Kontrol game intuitif via keyboard
+![Tetris Preview](Preview.png) <!-- optional if you have a screenshot -->
 
 ---
 
-## 🕹️ Kontrol
+## 🧩 Key Features
 
-| Tombol        | Aksi                  |
-|---------------|-----------------------|
-| ⬅️ Kiri       | Geser blok ke kiri     |
-| ➡️ Kanan      | Geser blok ke kanan    |
-| ⬇️ Bawah      | Percepat jatuh         |
-| 🔼 Atas       | Rotasi blok            |
-| `ESC`         | Keluar dari permainan  |
+- ✅ All 7 Tetris block shapes (I, J, L, O, S, T, Z)
+- 🔄 Block rotation with the up arrow key
+- ⬇️ Automatic block down movement
+- 💥 Full row deletion
+- 🧠 Collision detection and game over
+- 🧱 Color-based grid system
+- 🎮 Intuitive game controls via keyboard
 
 ---
 
-## 🚀 Cara Menjalankan
+## 🕹️ Controls
+
+| Buttons | Action |
+|---------------|------------------------|
+| ⬅️ Left | Slide block to the left |
+| ➡️ Right | Slide block to the right |
+| ⬇️ Down | Accelerate fall |
+| 🔼 Up | Rotate block |
+| `ESC` | Exit game |
+
+---
+
+## 🚀 How to Run
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/NAMA_KAMU/tetris-python.git
+git clone https://github.com/YOUR_NAME/tetris-python.git
 cd tetris-python
 ```
 
-### 2. Install Dependensi
-Pastikan `pygame` sudah terpasang:
+### 2. Install Dependencies
+Make sure `pygame` is installed:
 ```bash
 pip install pygame
 ```
 
-### 3. Jalankan Game
+### 3. Run the Game
 ```bash
 python Tetris.py
 ```
 
 ---
 
-## 🧪 Struktur Proyek
+## 🧪 Project Structure
 
 ```
 tetris-python/
-├── Tetris.py          # Main game file
-├── README.md          # Dokumentasi
-└── preview.png        # (Opsional) Screenshot game
+├── Tetris.py # Main game file
+├── README.md # Documentation
+└── preview.png # (Optional) Screenshots Game
 ```
 
 ---
 
-## 🧠 Catatan Teknis
+## 🧠 Technical Notes
 
-- Game menggunakan sistem grid 10x20.
-- Blok dirender berdasarkan koordinat 4x4 dan dihitung offset `x, y`.
-- Blok panjang (I) memiliki 2 rotasi: vertikal dan horizontal.
-- Fungsi `rotate()` memiliki validasi terhadap dinding/tabrakan.
-
----
-
-## 👨‍💻 Dibuat oleh
-
-**Muhammad Yusuf Aditiya**  
-🎓 Pelajar & Developer  
-💼 [LinkedIn](https://linkedin.com/in/USERNAME) | 🌐 [Portfolio](https://yourwebsite.com)  
-✉️ Email: your@email.com
+- The game uses a 10x20 grid system.
+- Blocks are rendered based on 4x4 coordinates and calculated using `x, y` offsets.
+- Long blocks (I) have two rotations: vertical and horizontal.
+- The `rotate()` function has wall/collision validation.
 
 ---
 
-## 📄 Lisensi
+## 👨‍💻 Created by
 
-Proyek ini menggunakan lisensi MIT. Silakan gunakan, modifikasi, dan distribusikan!
+**Muhammad Yusuf Aditiya**
+🎓 Student & Developer
+💼 [LinkedIn](https://linkedin.com/in/Myfza) | 🌐 [Portfolio](https://vizart.netlify.app)
+✉️ Email: vizart.id@email.com
